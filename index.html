@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Untuk Syifa 💕 | PixeLove Console</title>
+  <meta name="description"
+    content="Sebuah pesan spesial yang disiapkan dengan sepenuh hati untukmu, Syifa Sakinah Sofyan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════
+       LANDING PAGE
+  ═══════════════════════════════════════ -->
+  <div id="landing-page" class="landing">
+    <canvas id="stars-canvas" aria-hidden="true"></canvas>
+
+    <div class="landing-content">
+      <div class="landing-badge">
+        <span class="badge-pulse"></span>
+        <span class="badge-text">PESAN SPESIAL</span>
+      </div>
+
+      <div class="landing-hero">
+        <p class="hero-label">— Untuk —</p>
+        <h1 class="hero-name">
+          <span class="name-line">Syifa</span>
+          <span class="name-line">Sakinah</span>
+          <span class="name-line accent-line">Sofyan</span>
+        </h1>
+        <p class="hero-sub">Sesuatu yang sudah kusiapkan untukmu...</p>
+      </div>
+
+      <button id="start-btn" class="start-button" aria-label="Mulai">
+        <div class="start-inner">
+          <span class="start-icon">▶</span>
+          <span class="start-label">START</span>
+        </div>
+        <div class="start-ring ring-1" aria-hidden="true"></div>
+        <div class="start-ring ring-2" aria-hidden="true"></div>
+        <div class="start-ring ring-3" aria-hidden="true"></div>
+      </button>
+
+      <p class="landing-hint">Tekan untuk memulai perjalanan ✨</p>
+    </div>
+
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+       CONSOLE PAGE
+  ═══════════════════════════════════════ -->
+  <div id="console-page" class="console-page hidden">
+
+    <!-- Dynamic Background -->
+    <div class="bg-wrap" aria-hidden="true">
+      <div class="bg-scroller"></div>
+      <div class="bg-overlay"></div>
+
+      <!-- Floating Decorations -->
+      <div class="floating-decor">
+        <div class="decor-bubble" style="top: 15%; left: 10%; animation-delay: 0s; pointer-events: auto;">Kamu Hebat! 🌟
+        </div>
+        <div class="decor-bubble" style="top: 75%; left: 8%; animation-delay: 1.5s; pointer-events: auto;">Semangat
+          Terus! 💕</div>
+        <div class="decor-bubble" style="top: 25%; right: 8%; animation-delay: 0.5s; pointer-events: auto;">Cantik
+          Banget Hari Ini! ✨</div>
+        <div class="decor-bubble" style="top: 80%; right: 12%; animation-delay: 2s; pointer-events: auto;">I Love You!
+          💖</div>
+
+        <div class="decor-icon"
+          style="top: 40%; left: 5%; animation-delay: 1s; font-size: 2.5rem; pointer-events: auto;">🦋</div>
+        <div class="decor-icon"
+          style="top: 50%; right: 6%; animation-delay: 2.5s; font-size: 2.5rem; pointer-events: auto;">🌸</div>
+        <div class="decor-icon"
+          style="top: 10%; right: 25%; animation-delay: 0.8s; font-size: 2.5rem; pointer-events: auto;">🎀</div>
+        <div class="decor-icon"
+          style="top: 85%; left: 25%; animation-delay: 1.2s; font-size: 2.5rem; pointer-events: auto;">🌿</div>
+
+        <!-- Draggable Pixel Heart -->
+        <div class="drag-pixel-heart"
+          style="position:absolute; top:30%; right:15%; z-index:50; width:70px; height:70px; pointer-events:auto;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 11"
+            style="width:100%; height:100%; filter:drop-shadow(0 4px 6px rgba(255,107,142,0.4)); pointer-events:none;">
+            <path fill="#ff4d6d"
+              d="M2,0h3v1h-3v-1 M8,0h3v1h-3v-1 M1,1h5v1h-5v-1 M7,1h5v1h-5v-1 M0,2h13v3h-13v-3 M1,5h11v1h-11v-1 M2,6h9v1h-9v-1 M3,7h7v1h-7v-1 M4,8h5v1h-5v-1 M5,9h3v1h-3v-1 M6,10h1v1h-1v-1" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ THE CONSOLE ═══ -->
+    <div class="console-wrap">
+      <div class="console-body" id="console-body">
+
+        <!-- Top: Speakers + Brand -->
+        <div class="console-top">
+          <div class="speaker" aria-hidden="true">
+            <div class="speaker-grid">
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+            </div>
+          </div>
+          <div class="console-brand" style="display:flex;align-items:center;gap:4px;">
+            <span class="brand-px" style="font-size:0.6rem;">S | A Console</span><span class="brand-love">❤️</span>
+          </div>
+          <div class="speaker" aria-hidden="true">
+            <div class="speaker-grid">
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Screen Bezel + Glass -->
+        <div class="screen-bezel">
+          <div class="screen-glass">
+            <div id="screen-content" class="screen-content">
+              <!-- Injected by JS -->
+            </div>
+            <div class="screen-scanlines" aria-hidden="true"></div>
+            <div class="screen-glare" aria-hidden="true"></div>
+          </div>
+          <div class="bezel-led" aria-hidden="true"></div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls-row">
+
+          <!-- D-Pad -->
+          <div class="ctrl-left" role="group" aria-label="D-Pad">
+            <div class="dpad">
+              <button class="dp-btn dp-up" id="btn-up" data-btn="up" aria-label="Up">▲</button>
+              <div class="dpad-mid">
+                <button class="dp-btn dp-left" id="btn-left" data-btn="left" aria-label="Left">◀</button>
+                <div class="dp-center" aria-hidden="true"></div>
+                <button class="dp-btn dp-right" id="btn-right" data-btn="right" aria-label="Right">▶</button>
+              </div>
+              <button class="dp-btn dp-down" id="btn-down" data-btn="down" aria-label="Down">▼</button>
+            </div>
+          </div>
+
+          <!-- System Buttons -->
+          <div class="ctrl-center">
+            <button class="sys-btn" id="btn-select" data-btn="select" aria-label="Select">SEL</button>
+            <button class="sys-btn home-btn" id="btn-home" data-btn="home" aria-label="Home">⌂</button>
+            <button class="sys-btn" id="btn-start-sys" data-btn="start" aria-label="Start">STA</button>
+          </div>
+
+          <!-- ABXY Buttons -->
+          <div class="ctrl-right" role="group" aria-label="Action Buttons">
+            <div class="abxy">
+              <button class="act-btn btn-y" id="btn-y" data-btn="y" aria-label="Y">Y</button>
+              <div class="abxy-mid">
+                <button class="act-btn btn-x" id="btn-x" data-btn="x" aria-label="X">X</button>
+                <button class="act-btn btn-b" id="btn-b" data-btn="b" aria-label="B">B</button>
+              </div>
+              <button class="act-btn btn-a" id="btn-a" data-btn="a" aria-label="A">A</button>
+            </div>
+          </div>
+
+        </div><!-- /controls-row -->
+
+        <!-- Bottom Grips -->
+        <div class="console-bottom">
+          <div class="grip grip-l"></div>
+          <div class="charge-port" aria-hidden="true"></div>
+          <div class="grip grip-r"></div>
+        </div>
+
+      </div><!-- /console-body -->
+    </div><!-- /console-wrap -->
+
+  </div><!-- /console-page -->
+
+  <script src="script.js?v=4"></script>
+</body>
+
+</html>
